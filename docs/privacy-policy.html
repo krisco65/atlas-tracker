@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Atlas Tracker - Privacy Policy</title>
+    <title>AtlasTracker — Privacy Policy</title>
     <style>
         :root {
             --bg-color: #0a0a0a;
             --card-bg: #1a1a1a;
             --text-color: #e0e0e0;
-            --text-muted: #888;
+            --text-muted: #b8b8be;
             --accent: #007AFF;
             --border: #333;
         }
@@ -26,6 +26,12 @@
             color: var(--text-color);
             line-height: 1.6;
             padding: 20px;
+        }
+
+        a, a:visited {
+            color: #78c7ff;
+            text-underline-offset: 0.15em;
+            overflow-wrap: anywhere;
         }
 
         .container {
@@ -184,7 +190,7 @@
 
         @media (max-width: 600px) {
             .container {
-                padding: 20px 15px;
+                padding: 8px 0;
             }
 
             h1 {
@@ -199,34 +205,55 @@
 </head>
 <body>
     <main class="container">
-        <h1>Atlas Tracker Privacy Policy</h1>
-        <p>Updated November 19, 2026.</p>
-        <p>Atlas Tracker stores tracking records locally. The free TestFlight build 5 includes experimental Atlas AI. The record-keeping edition prepared for App Store review omits the chat and its model. Atlas does not operate an account, cloud synchronization, advertising, or analytics service for these records. Exports, device backups, support messages and Apple platform services have separate data flows described below.</p>
-        <h2>Records stored on your device</h2>
-        <p>The app stores compound names, schedules, dose amounts and times, injection sites, reported effects, notes, weights, inventory and preferences in its app container. Versions with journaling may also store journal entries, goals and attachments you select. It uses Core Data for tracking records and system preferences for settings. In builds with AI chat, recent chat history is saved in a local file. These records support logging, reminders, reference lookup and local charts.</p>
-        <h2>Atlas AI</h2>
-        <p>In builds that include it, Atlas AI is designed to generate educational responses on-device using bundled llama/ggml runtime code, a Qwen-derived model and a MiniLM reference encoder. Its normal release path does not send prompts, retrieved context or answers to a remote model provider. The app includes third-party notices and an artifact manifest. Local AI can be inaccurate; it does not provide medical care, diagnosis or treatment.</p>
-        <p>Chat storage retains a bounded recent history. Older messages are removed when history is read or saved according to the app retention window; this is not a promise of background deletion at an exact clock time. You can clear chat history in the app. The current chat directory is marked to be excluded from device backups; previously created backups or exported copies are not retroactively deleted. Developer-only simulator configurations are separate from distributed on-device builds.</p>
+        <h1>AtlasTracker Privacy Policy</h1>
+        <p>Updated December 23, 2026</p>
+        <p><strong>AtlasTracker: Personal Health</strong> appears as <strong>Atlas Tracker</strong> on your iPhone. This policy describes the App Store edition and explains where the earlier TestFlight beta differed.</p>
+        <p>AtlasTracker stores tracking records on your iPhone. The app does not upload those records to us. We run no account or cloud sync service for them. We do not sell tracking records or use them for advertising.</p>
+        <p>Visiting this website or emailing support is separate from using the app. Our Gmail inbox is connected to AI tools, including Codex, that may search and summarize messages.</p>
+        <h2>Records on your iPhone</h2>
+        <p>The app stores compound names, schedules, doses, injection sites, reported effects, notes, weights, inventory, journal entries, goals, selected attachments and preferences locally. It uses them for recordkeeping, reminders and charts.</p>
+        <p>The Adherence view compares your logs with the schedule you entered. It cannot verify whether you took a dose.</p>
         <h2>Optional Apple Health import</h2>
-        <p>The current Settings import asks Apple Health for permission to read body-weight entries and copies selected entries into Atlas. It does not automatically write Atlas records to Apple Health or request other Health data types. You can revoke Health access in Apple&#x27;s Health permission controls. Revoking access does not delete records already imported into Atlas; remove those records separately if desired. Apple controls the Health store and any Health synchronization enabled in your Apple settings.</p>
-        <h2>File protection and app lock</h2>
-        <p>Atlas requests Apple&#x27;s complete file protection for its Core Data store files and current chat-history file. This uses iOS data protection; Atlas does not add a separate SQLCipher database or an app-managed database encryption key. Protection varies with the file, device state and system configuration, and is not an assurance that every export, preference, backup or previously saved copy has identical protection.</p>
-        <p>If enabled, Face ID or Touch ID uses Apple&#x27;s authentication service. Atlas receives the authentication result, not your face or fingerprint data. Keep your device passcode and system settings secure.</p>
+        <p>If you choose to import weight, the app requests permission to read body weight only. It copies entries for the dates you select and does not write to Apple Health.</p>
+        <p>You can revoke access in Apple’s Health permission settings. Remove imported records separately in AtlasTracker. Apple controls the Health store and any Health synchronization you enable.</p>
+        <h2>File protection and App Lock</h2>
+        <p>AtlasTracker requests complete iOS file protection for its Core Data tracking database. Protection depends on your device settings and lock state. Preferences, exported files and backups can have different protections.</p>
+        <p>App Lock uses Apple’s authentication service. The app receives the result. AtlasTracker never receives your face or fingerprint data.</p>
         <h2>Reminder privacy</h2>
-        <p>The planned App Store edition starts with Discreet Mode on. Dose and low-stock reminders then omit compound names and amounts. You can change the setting in Atlas. An explicit choice or one recovered from a tracking backup takes precedence. Apple controls notification previews and their visibility on your device.</p>
-        <h2>Exports, backups and external links</h2>
-        <p>CSV dose-history files and PDF reports are created locally when you request them. Full reports can include dose details, reported effects, notes, weights and journal records for the selected dates. In versions offering Dose Summary Only, that choice limits the file to recorded dates and times, compound names, amounts, units and record types. The report formats are not complete app backups and cannot restore all relationships and settings. Exported report content is readable by the destination you select; it is not protected by a separate Atlas password. Sharing a report or saving it to a cloud-backed location sends that copy to the service you choose.</p>
-        <p>Atlas does not run a cloud sync service. In the free TestFlight build, iOS or computer backups can include eligible tracking records according to your device settings. The chat directory requests backup exclusion. The prepared App Store edition also asks iOS to exclude the tracking database and journal attachments from automatic device backups. Apple ultimately controls system backups. Use Back Up Tracking Data to keep a copy you can restore before changing phones or deleting Atlas. App deletion or Reset All Data does not erase external backups, Apple Health records, emailed material or files already shared elsewhere. See Apple&#x27;s documentation for your device backup settings.</p>
-        <p>Opening support, policy or source links uses the selected email app or browser, which can contact external services under their own policies. These actions are initiated by you.</p>
-        <h2>Support and beta feedback</h2>
-        <p>If you email support or send price feedback, we receive the email address and content you choose to send. We use them to answer your request or evaluate the proposed price. Please use fictional examples or redact health records before sending screenshots.</p>
-        <p>When you request a paid-launch notice using our optional Google Form, Google stores the email address you enter and the time of submission for AtlasTracker. Only enter your email address. We use it for one email when the paid iPhone app launches. You can also request or cancel a notice or ask us to delete a response by emailing <a href="mailto:krisco65@gmail.com">krisco65@gmail.com</a>. We remove the launch list after sending the notice. Our email provider and Google's standard backup retention may retain copies for a limited period.</p>
-        <p>App Store and TestFlight distribution, system diagnostics and feedback sent through Apple&#x27;s tools are handled by Apple and may make diagnostic or feedback information available to the developer. Atlas does not embed an advertising, analytics or remote crash-reporting SDK. This distinction does not mean Apple or an email provider collects nothing.</p>
+        <p>Discreet Mode starts on for a fresh install. A previous choice or a restored backup can change it. While it is on, newly scheduled dose and low-stock alerts omit compound names and amounts from titles and messages.</p>
+        <p>Delivered alerts and existing snoozes can retain earlier wording. Check Discreet Mode after restoring and review notification previews in iPhone settings. The app name and alert time may still appear.</p>
+        <p>To handle reminder actions, the app gives iOS local notification details that can include record identifiers, scheduled times, amounts, units and a copy of a group schedule.</p>
+        <h2>PDF and CSV reports</h2>
+        <p>The app creates reports locally. The initial settings cover all dates with <strong>Dose Summary Only</strong> on. The summary includes recorded dates and times, compound names, amounts, units and record types. Even this shorter report can reveal sensitive information.</p>
+        <p>Full reports may include notes, injection sites, effects, weights, journal entries and attachment listings. Full CSV files include record identifiers and can include schedule details. A full PDF can name plans with no doses in the selected period and show linked record times outside it.</p>
+        <p>Review the file and recipient before sharing. The app adds no separate password. A recipient or storage service you choose controls its copy. PDF and CSV reports cannot restore your tracking data.</p>
+        <h2>Backups and restoring</h2>
+        <p>The App Store edition asks iOS to exclude the tracking database and journal attachments from automatic device backups. Apple controls system backups. Before switching phones, resetting, restoring or deleting the app, use <strong>Back Up Tracking Data</strong> in Settings.</p>
+        <p>A tracking backup can include doses, schedules, inventory, weight, goals, journal entries, photos, documents and selected preferences. It excludes chats. There is no separate app password for the file. Save it securely outside the app, verify you can access it and never send it to support.</p>
+        <p>Use only a trusted backup you made. Check the date and record counts before confirming. <strong>Restore Tracking Backup</strong> replaces current tracking data and can change Discreet Mode and your weight unit. Your current App Lock and device permissions are preserved.</p>
+        <h2>Website and support email</h2>
+        <p>In the App Store edition, <strong>Report Issue</strong> opens the support page in your browser. It sends no email or app records. GitHub Pages hosts this site and logs visitor IP addresses for security. Your browser and email provider handle requests under their own policies.</p>
+        <p>If you email us, we receive your email address, message and attachments. AI tools connected to Gmail, including Codex, may search and summarize these messages to identify requests needing a reply.</p>
+        <p>Send only technical steps, app version if known, iPhone model and iOS version. Use fictional examples or fully redacted screenshots. Remove notification banners. Never send health details, backups, exports, raw logs, Apple diagnostic reports, passwords or device identifiers.</p>
+        <p>We use support mail only to handle your request. We do not add senders to a launch list or combine their messages with Apple reports. We close a request when it is resolved, withdrawn or answered with no follow-up left.</p>
+        <p>At closure we manually delete the thread, sent replies, attachments, working copies and identifiable summaries under our control.</p>
+        <p>For earlier deletion, contact us from the same address with just enough information to locate the request. Leave out health details. Email and AI providers may retain copies in trash, backups or system records under their own settings.</p>
+        <h2>Launch notices and price feedback</h2>
+        <p>If you request a launch notice through the optional Google Form, Google stores your email address and submission time. Enter only your email. We use it for one launch email and remove the list after sending. We use separate price feedback to evaluate pricing.</p>
+        <p>To request or cancel a notice or ask us to delete a response, email <a href="mailto:krisco65@gmail.com">krisco65@gmail.com</a>. Provider-managed copies may remain under the provider’s retention settings.</p>
+        <h2>Apple diagnostics</h2>
+        <p>Apple handles App Store and TestFlight distribution, system diagnostics and feedback sent through its tools. Apple may make reports available to developers. For this release we leave individual reports with Apple and troubleshoot with fictional examples. Apple controls retention in its systems.</p>
+        <p>The App Store edition has no advertising, analytics or remote crash-reporting SDK. Errors may be logged locally.</p>
+        <h2>Earlier TestFlight beta</h2>
+        <p>TestFlight build 5 has expired. It included an experimental on-device AI chat and a calculator. Neither feature is in the App Store edition. The beta used an email link for Report Issue.</p>
+        <p>The beta processed prompts and responses locally and kept a limited recent chat history. It trimmed older messages when reading or saving history. It requested backup exclusion for the chat folder. Earlier device backups could include tracking records, and older copies can persist.</p>
         <h2>Your controls</h2>
-        <p>You can edit or delete records, clear chat history, change notification and biometric preferences, and choose whether to import or share data. Reset All Data removes the app&#x27;s tracking records, custom compounds, chat and settings, then restores the default reference library. External copies remain under the control of their storage provider or recipient.</p>
-        <p>Atlas is intended for adults. Its App Store age rating is determined by Apple&#x27;s current questionnaire and regional rules; it is not a medical suitability assessment.</p>
+        <p>You can edit or delete records and change notification and App Lock settings. Before using <strong>Reset All Data</strong>, save a tracking backup if you need the records.</p>
+        <p>Reset removes local tracking records, custom compounds and settings and restores the default library. It also attempts to clear journal files, temporary exports and any old chat history. If the app reports a cleanup error, some files may remain.</p>
+        <p>Resetting or deleting the app cannot remove Apple Health entries, external backups, emails or files you already shared. Contact the recipient or service about those copies.</p>
+        <p>AtlasTracker is intended for adults. An App Store age rating does not assess medical suitability.</p>
         <h2>Contact and policy changes</h2>
-        <p>Contact: <a href="mailto:krisco65@gmail.com">krisco65@gmail.com</a>. Use this address for support, privacy questions or requests about correspondence you have sent us. We do not sell tracking records or use them for advertising. This policy will be updated when app behavior changes; the date above identifies this revision.</p>
+        <p>For privacy questions or support, email <a href="mailto:krisco65@gmail.com">krisco65@gmail.com</a>. We update this policy when practices change. The date above identifies this revision.</p>
         <p><a href="./">AtlasTracker for iPhone</a> · <a href="support.html">Support</a></p>
     </main>
 </body>
